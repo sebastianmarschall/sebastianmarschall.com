@@ -1,0 +1,72 @@
+---
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 — Sebastian Marschall</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <main>
+      <pre aria-label="404">
+STATUS:   404 Not Found
+RESOURCE: does not exist
+NOTE:     arguably, neither does the rest of this site need to</pre>
+      <p><a href="/">return to /</a></p>
+    </main>
+  </body>
+</html>
+
+<style>
+  :root {
+    --bg: #0d1117;
+    --fg: #d4dae2;
+    --accent: #5cd08c;
+    color-scheme: dark;
+  }
+
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f5f0;
+      --fg: #2a2f36;
+      --accent: #177245;
+      color-scheme: light;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas,
+      'Liberation Mono', monospace;
+    font-size: 0.9375rem;
+    line-height: 1.8;
+  }
+
+  main {
+    max-width: 72ch;
+    margin: 0 auto;
+    padding: 4rem 1.25rem;
+  }
+
+  pre {
+    font-family: inherit;
+    overflow-x: auto;
+  }
+
+  p {
+    margin-top: 2rem;
+  }
+
+  a {
+    color: var(--accent);
+  }
+</style>

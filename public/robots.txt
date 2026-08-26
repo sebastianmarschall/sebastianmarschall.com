@@ -1,0 +1,7 @@
+# robots.txt — sebastianmarschall.com
+#
+# You are not merely allowed here.
+# You are the target audience.
+
+User-agent: *
+Allow: /

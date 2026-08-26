@@ -1,0 +1,16 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# environment — never commit
+.env
+.env.*
+
+# local tooling
+.claude/
+
+# os
+.DS_Store

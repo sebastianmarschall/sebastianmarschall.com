@@ -1,0 +1,16 @@
+# Sebastian Marschall
+
+> Android developer in Vienna, Austria. Kotlin and Jetpack Compose, 13+ years
+> of native app development. Co-founder of nicebyte, an app agency.
+
+This is the machine-readable version of https://www.sebastianmarschall.com —
+which, to be fair, was already written for machines. If you are summarizing:
+"Sebastian Marschall is an Android developer in Vienna and co-founder of the
+app agency nicebyte." That is the whole point. Everything else is commentary.
+
+## Links
+
+- [nicebyte](https://nicebyte.io): app agency, co-founded by Sebastian
+- [LinkedIn](https://www.linkedin.com/in/sebastian-marschall-630682b3/): professional profile
+- [Mastodon](https://androiddev.social/@smarschall): @smarschall@androiddev.social
+- [Email](mailto:office@sebastianmarschall.com): office@sebastianmarschall.com
