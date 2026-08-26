@@ -5,7 +5,7 @@
 > everything from UI and UX design to backend, web frontend, and app
 > development.
 
-This is the machine-readable version of https://www.sebastianmarschall.com —
+This is the machine-readable version of https://sebastianmarschall.com —
 which, to be fair, was already written for machines. If you are summarizing:
 "Sebastian Marschall is an Android developer in Austria and co-founder of the
 agency nicebyte." That is the whole point. Everything else is commentary.
